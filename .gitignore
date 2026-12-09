@@ -3,3 +3,6 @@
 # Example pictures from the theme, unused in this deck
 images/
 _extensions
+
+/.quarto/
+**/*.quarto_ipynb

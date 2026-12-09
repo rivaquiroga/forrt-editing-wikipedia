@@ -7,12 +7,12 @@ format:
   forrt-revealjs:
     slide-number: false
     embed-resources: true
+    output-file: index.html
 forrt-area: res          # edu, res, jus or com
 forrt-section: picture   # picture or stripe: the kind of section slide for headings that name neither
 forrt-castle: animated     # still, or animated: the tower builds itself on the title slide
 forrt-logo: true         # false hides the corner logo on every slide
 forrt-closing: false      # false leaves out the closing slide; see the README to change it
-bibliography: references.bib
 ---
 
 # Logging in {.numbered number="1"}
