@@ -1,0 +1,5 @@
+.DS_Store
+.quarto/
+# Example pictures from the theme, unused in this deck
+images/
+_extensions

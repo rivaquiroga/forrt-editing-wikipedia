@@ -1,0 +1,136 @@
+---
+title: "Editing Wikipedia Articles"
+author:
+  - name: FORRT
+    affiliation: Framework for Open and Reproducible Research Training
+format:
+  forrt-revealjs:
+    slide-number: false
+    embed-resources: true
+forrt-area: res          # edu, res, jus or com
+forrt-section: picture   # picture or stripe: the kind of section slide for headings that name neither
+forrt-castle: animated     # still, or animated: the tower builds itself on the title slide
+forrt-logo: true         # false hides the corner logo on every slide
+forrt-closing: false      # false leaves out the closing slide; see the README to change it
+bibliography: references.bib
+---
+
+# Logging in {.numbered number="1"}
+
+## 
+
+:::: {.columns .middle}
+::: {.column width="45%"}
+Anyone can edit Wikipedia, but it is better to **log in first**.
+
+- Your edits are credited to you
+- You can track your contributions
+- Other editors trust accounts more
+:::
+
+::: {.column width="55%"}
+![](img/edit-not-logged-in.png){.screenshot fig-alt="The Women in STEM article open in the editor, with a notice: You are not logged in. Once you make an edit, a temporary account will be assigned to you and will expire within 90 days. If you log in or create an account, your edits will be attributed to a username."}
+:::
+::::
+
+# Editing an article {.numbered number="2"}
+
+## Editing 
+
+:::: {.columns .middle}
+::: {.column width="45%"}
+Open the article you want to improve and click **Edit** at the top.
+:::
+
+::: {.column width="55%"}
+![](img/article.png){.screenshot fig-alt="The top of the Wikipedia article Women in STEM, with the tabs Read, Edit and View history above the opening paragraphs."}
+:::
+::::
+
+## The editor
+
+:::: {.columns .middle}
+::: {.column width="45%"}
+The page now works like a **word processor**.
+
+- Change the text directly where you see it
+- Use the toolbar to add links, citations and formatting
+:::
+
+::: {.column width="55%"}
+![](img/editor.png){.screenshot fig-alt="The Women in STEM article in edit mode, with a toolbar above the text: undo and redo, a Paragraph style menu, text style, link, Cite, lists, Insert, special characters, help and a greyed-out Publish changes button."}
+:::
+::::
+
+
+## Adding citations 
+
+:::: {.columns .middle}
+::: {.column width="45%"}
+- Place the cursor where the citation should go
+- Click **Cite** in the toolbar
+:::
+
+::: {.column width="55%"}
+![](img/edit-citation-1.png){.screenshot fig-alt="The editor toolbar with the Cite button selected and a pop-up explaining that content must be verifiable through citations to reliable sources such as books, newspapers and websites."}
+:::
+::::
+
+
+## Adding citations 
+
+:::: {.columns .middle}
+::: {.column width="45%"}
+Paste de **DOI** of the source you want to add and click **Create**: Wikipedia fills in the reference for you.
+
+- Use **Manual** to type the details yourself
+- Use **Re-use** to cite a source already in the article
+:::
+
+::: {.column width="55%"}
+![](img/edit-citation-2.png){.screenshot fig-alt="The Add a citation dialog on its Automatic tab, with a field to enter a link or reference code such as an ISBN or DOI and a Create button. Tabs for Manual and Re-use sit beside it."}
+:::
+::::
+
+# Publishing changes {.numbered number="3"}
+
+## Publish
+
+:::: {.columns .middle}
+::: {.column width="45%"}
+When you are done, click **Publish changes…** in the top right corner.
+
+Nothing is saved until you publish, so don't close the tab before.
+:::
+
+::: {.column width="55%"}
+![](img/publish-changes.png){.screenshot fig-alt="The right end of the editor toolbar, with the blue Publish changes button above the edited text, where a new citation number 3 now follows a sentence."}
+:::
+::::
+
+## Writing a publishing message
+
+:::: {.columns .middle}
+::: {.column width="45%"}
+Write a short **edit summary** so other editors know what you changed, for example *"Added replication study..."*.
+
+- **Review your changes** shows what will change
+- **Publish changes** makes your edit live
+:::
+
+::: {.column width="55%"}
+![](img/publish-message.png){.screenshot fig-alt="The Save your changes dialog, with an Edit summary box reading Describe what you changed, checkboxes for minor edit and Watch this page, the CC BY-SA 4.0 licence notice, and buttons for Review your changes and Publish changes."}
+:::
+::::
+
+# What happens next {.numbered number="4"}
+
+## After you publish
+
+Your edit is **live right away**, but it is not the last word.
+
+- Other editors may **revert** it or change it
+- Disagreements are discussed on the article's **Talk** page
+- Tick **Watch this page** to be notified of changes and replies
+- **View history** shows who changed what, and when
+- On some protected articles, edits by new accounts wait for review before they appear
